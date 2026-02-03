@@ -1,0 +1,330 @@
+nav {
+    top: 0%;
+    width: 100%;
+    height: 40px;
+    background-color: rgba(160, 81, 45, 0.381);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    z-index: 2;
+    ;
+    position: fixed;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+nav ul li {
+    margin-left: 5%;
+
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: large;
+}
+
+nav ul li :hover {
+    color: rgb(0, 0, 0);
+}
+
+.dancing-script {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+header {
+    background-image: linear-gradient(rgba(227, 135, 6, 0.341), rgba(0, 0, 0, 0.7)), url(images/alexandru-stavrica-170390-800x760.jpg);
+
+
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    width: 100%;
+
+    text-align: center;
+    border-radius: 30px;
+    position: relative;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal
+}
+
+header img {}
+
+.text {
+    color: white;
+    font-size: 20px;
+    padding-top: 5%;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal
+}
+
+nav img {
+    width: 170px;
+    height: 30px;
+    left: 0px;
+
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    top: 0%;
+    margin: 10px;
+    width: 40%;
+    justify-content: end;
+    list-style: none;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal
+}
+
+.btns {
+    margin-top: 5%;
+
+
+}
+
+.btns :hover {
+    background-color: rgb(246, 122, 6);
+    color: wheat;
+
+}
+
+.btnmore {
+    color: white;
+    background-color: transparent;
+    border: 5px solid white;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+}
+
+.contentus {
+    color: white;
+    background-color: transparent;
+    border: 5px solid white;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    margin-left: 20px;
+
+}
+
+.test {
+    margin-left: 20px;
+
+}
+
+.section2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 50vh;
+    margin-top: 50px;
+
+
+}
+
+.section2 img {
+    margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 30px;
+    width: 100%;
+    height: 400px;
+    margin: 3% auto;
+    ;
+
+}
+
+.text1 {
+    margin-left: 20px;
+    margin-right: 20px;
+    width: 50%;
+    height: 100%;
+    list-style: none;
+    font-size: larger;
+
+
+}
+
+
+.reverse {
+    background-color: rgba(160, 81, 45, 0.514);
+    width: 100%;
+    height: 70vh;
+    color: white;
+    font-size: larger;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal
+}
+
+.reverse img {
+    width: 100%;
+    height: 400px;
+    border-radius: 30px;
+
+}
+
+
+
+.text4 {
+    text-align: center;
+}
+
+.section4 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 50vh;
+    text-align: center;
+    justify-content: space-between;
+
+}
+
+.teet {
+    display: none;
+}
+
+.artical {
+    width: 25%;
+    margin-right: 5%;
+}
+
+article img {
+    width: 80%;
+}
+
+.yp {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    margin-top: 10%;
+
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 30vh;
+    background-color: rgba(138, 73, 43, 0.858);
+    color: white;
+    justify-content: space-between;
+}
+
+.we {
+    width: 25%;
+}
+
+.logo {
+    text-align: center;
+    justify-content: center;
+    background-color: rgba(121, 62, 21, 0.678);
+}
+
+.div {
+    position: relative;
+    width: 100%;
+
+    overflow: hidden;
+}
+
+.div img {
+
+    object-fit: hidden;
+}
+
+.dii {
+    position: absolute;
+    width: 100%;
+    height: 50vh;
+    border-radius: 20%;
+
+    top: 0%;
+    left: 0%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.585);
+    color: white;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.div:hover .dii {
+    opacity: 1;
+
+}
+
+.lolg {
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.anime::after {
+    content: "?";
+    animation-name: ma;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ma {
+    10% {
+        content: " Ba?"
+    }
+
+    20% {
+        content: "Bak?"
+    }
+
+    30% {
+        content: "Bake?"
+    }
+
+    40% {
+        content: "Baker?"
+    }
+
+    50% {
+        content: "Bakery?"
+    }
+
+    60% {
+        content: "Baker?"
+    }
+
+    70% {
+        content: "Bake?"
+    }
+
+    80% {
+        content: "Bak?"
+    }
+
+    90% {
+        content: "Ba?"
+    }
+
+    100% {
+        content: "?"
+    }
+}
